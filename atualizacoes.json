@@ -15,6 +15,17 @@
           "Abrir o diário toca o som de folhear a página, e a vacina tem o som da seringa.",
           "No modo desenvolvedor, dá para forçar o tempo (sol, nublado, chuva, tempestade, frio ou calor) para testar.",
           "O som dos passarinhos agora toca também no jardim da frente e na entrada do carro, e não só no quintal."
+        ],
+        "en": [
+          "Vaccine and deworming, with dates. The vaccine lasts 14 days and the dewormer 7. The pets you already have and newly adopted ones have 3 days to get the first dose. The dates follow the real calendar, even with the game closed. But offline, the pet only feels it while you play: with the vaccine overdue, the pet gets sick more easily; with the dewormer overdue, it gets hungrier and its health drops slowly, without getting better on its own; Dr. Helena gives them at the shop and on home visits (vaccine 30 coins, dewormer 15) and tells you the next date. If the pet is still up to date, she says so and does not charge; the game warns you one day before the date and on the day; the checkup also talks about the vaccine, the dewormer and the weight.",
+          "The pet's diary, in its menu (\"Diary of ...\"), to hear line by line: age, weight, how many days it has been with you, the vaccine and dewormer dates, its favorite food and preferred bath (only after you find out), its personality, tricks and stories, from newest to oldest (vaccines, illnesses, tricks learned, contests and discoveries).",
+          "Weight: the pet gains weight with a bowl that is always full, treats and sweets, and loses weight with hunger, walks and play. The diary says the weight in kilos and whether it is skinny, at the right weight or chubby.",
+          "Weather and seasons, with the seasons of Brazil (summer starts in December). The weather follows the real date and time: sunny, cloudy, rain and storm, with the temperature for each hour. In summer it rains more, with afternoon showers; winter is dry and cold early in the morning. The T key says the weather along with the time: \"It is 15:20. Spring, raining, 21 degrees.\" The game tells you when it starts or stops raining, when a storm begins and when the sun comes out. In the rain, pets outside run indoors, come in wet and shake themselves off. Pets inside do not go out to the back yard. Rain makes whoever stays in it dirty. In a storm, thunder scares the pets that are awake. In the cold, pets stay indoors more, nap more and shiver outside. In the heat, they look for shade and the dog pants. Weather sounds: rain outside, rain on the roof when you are inside, the storm, the wind, cicadas on hot afternoons and crickets at night. Birds sing more in the morning and are quiet at night and in the rain. The weather, syringe, diary and contest sounds are temporary, from Freesound, and can be replaced later.",
+          "The pet contest at Animais & Vida, in Marta's menu. Bring your pet on the leash and pay a 10 coin entry fee. Marta scores health, happiness, cleanliness, coat, trust in you, tricks and weight, with a bit of luck of the day, and three other pets compete. First place wins 100 coins, second 50 and third 25. Each pet can enter once a day, with fanfare, cheering and applause.",
+          "The sounds Nicole picked on the sound site are now in the game, adjusted as she asked: volume, background hiss removed, sounds that were on one side only now centered, and long sounds cut into several pieces. Almost all of them have several versions, and the game picks one at random each time: the cat's trill, the doorbell, snoring, the dog's and the cat's yawn, ear scratching, licking, kneading, shaking off, the wagging tail, the scared whimper, dreaming and growling; the small and big mixed-breed barks, the barks of each dog breed and the meows of the Siamese, Persian, Bengal, Sphynx, Ragdoll and Angora.",
+          "Opening the diary plays a page-turning sound, and the vaccine has a syringe sound.",
+          "In developer mode, you can force the weather (sunny, cloudy, rain, storm, cold or hot) for testing.",
+          "The bird sounds now also play in the front garden and on the driveway, not only in the back yard."
         ]
       },
       "arquivos": {
@@ -62,6 +73,27 @@
           "A tigela (ou o brinquedo) na sua mão aparecia num lugar da casa quando você subia ao andar de cima ou saía para a rua com ela, e os pets iam comer ou beber nela lá. Agora ela fica com você, e os pets não comem na tigela que está na sua mão.",
           "Uma conta nova começava na hora parada da última conta aberta, e não na hora de agora.",
           "O pet latia e miava mesmo dormindo. Agora, dormindo, ele fica quieto, não reclama e não late quando você abre o menu dele."
+        ],
+        "en": [
+          "Each pet has its own bedtime, and they never all go to sleep at once. The dog sleeps all night and goes to bed between 21:30 and 23:30. The cat goes later, sleeps less at night and takes an afternoon nap. Outside those hours, a tired pet still takes a nap, but not when half the house is already asleep.",
+          "Pets do the things real pets do. The sound plays from where the pet is, and what it did is only spoken when you are close (up to 4 meters), so you are not flooded with messages: both scratch their ear with a paw, yawn when sleepy and, when hungry, look at you and at the bowl asking for food; asleep, they snore softly and sometimes dream, moving their paws with a muffled whimper, without really barking; when they wake up, they stretch and yawn; the dog turns around a few times before lying down, looks at you wagging its tail with its ears up, jumps for joy when you get home, shakes all over after a wet bath and gets scared by loud noises (the toilet flush and the gate); the cat licks itself, kneads, rubs against your leg purring, blinks slowly at you (that is \"I trust you\") and sometimes brings a gift and drops it at your feet. It also gets scared by loud noises, and hisses.",
+          "When petted, the dog wags its tail and moves its ears according to how happy it is: very happy, it wags hard and raises its ears; sad, it wags slowly, with its ears down. You can hear the tail wagging.",
+          "Nearby item sound, like the radar: when you pass close to something you can pick up (bowls, the watering can and toys), a sound plays once, from where the thing is. It only plays again after you move away. Right next to it, or on top of it, another sound plays, so you know you can pick it up.",
+          "The fridge at home has the sound of its motor, always on.",
+          "More real pet behavior: the cat greets you with a short trill (\"brrrp\") when you get home; the cat turns its ears toward a little noise you did not even hear (text only, up close); the dog gets restless at the end of the day, from 20:00 to 22:00: it walks and plays more, moves faster and sometimes runs around the house; the house has a doorbell at the gate: now and then, during the day, the mail carrier rings it. The dogs hear it before you do, bark and run to the gate a few seconds before it rings. Upstairs, you hear it from afar; the dog sniffs your pocket when you have a treat; you can offer a sweet from the bakery (the cake or the donut) in the pet's menu. The cat sniffs it and refuses, because it cannot taste sweetness, and you keep the sweet. The dog eats it, but the game warns that sweets are bad for it; the mixed-breed dog's bark follows its size: deeper for a big one, higher for a small one. The mixed-breed dogs you already have change too.",
+          "New sounds: three new balls indoors, one on the grass, the pet catching the ball in its mouth, four squeaky balls, four bells for the toy mouse, three more sniffs, two ropes and two throwing sounds. When there are several versions, the game picks one at random each time. The cat's hiss lost its faint beginning. Credits for the Freesound sounds are in CREDITOS.md.",
+          "The game clock always shows the real time. With the game closed, pets stay as you left them (they do not get hungry or thirsty), but the clock no longer falls behind.",
+          "Pets bark and meow now and then, at no set time, instead of every few seconds. Energetic and playful pets are more vocal; calm and shy ones, much less.",
+          "Cats and dogs of \"no defined breed\" are now of the mixed breed.",
+          "On Android, the game saves as soon as it goes to the background (when you switch apps or the screen turns off), because the system may close the game without warning.",
+          "Closing the window with a non-pausing menu open (the Shift + Enter one, for example) now saves the game before closing.",
+          "The open tap made almost no sound: the recording of running water was very quiet. Now it has real running water, all around you.",
+          "The game time got stuck behind the real time every time you closed and opened the game.",
+          "The game could freeze at home: pets, cars and autosave stopped and only came back by closing the game. It happened when a pet pooped outside the litter box, the poop stayed on the floor and then a pet changed place (went up the stairs, went out with you on the leash, or you bought or adopted something). The same pet's next poop froze everything.",
+          "When a pet went up the stairs, went out on the leash or came home, the other pets in the house forgot what they were doing: a pet sleeping in its bed kept sleeping, but as if on the floor (resting more slowly, and another pet could lie in the same spot), tag stopped, the pet coming to your whistle gave up and a rolling ball stopped halfway. Now each one keeps doing what it was doing.",
+          "The bowl (or toy) in your hand appeared somewhere in the house when you went upstairs or out to the street with it, and the pets went there to eat or drink from it. Now it stays with you, and pets do not eat from the bowl in your hand.",
+          "A new account started at the stopped time of the last account opened, instead of the current time.",
+          "Pets barked and meowed even while asleep. Now, while asleep, they stay quiet, do not complain and do not bark when you open their menu."
         ]
       },
       "arquivos": {
@@ -105,6 +137,23 @@
           "O assobio do G não acorda mais o pet que está dormindo.",
           "A ajuda (F1) do mapa explica as teclas novas.",
           "Os pets voltam a brincar com frequência com os mordedores, as bolas e os outros brinquedos."
+        ],
+        "en": [
+          "Shift + Enter opens the menu of the pet or thing near you, with everything you can do and the details. With nothing nearby, it opens the game menu.",
+          "These menus do not pause the game: while you choose, pets keep walking, playing and making noise. Escape still pauses.",
+          "Game menu (Shift + Enter away from everything), with: My profile: your name, how much money you have, how many pets you have and which ones, with each one's species, breed, sex and age; My pets, the inventory and the things nearby, up to 30 meters.",
+          "Your profile is also in the pause menu (Escape).",
+          "Shift + G whistles at any time, even with a pet next to you, and calls all your pets, even the ones on the other floor. The game says who is coming, who did not want to come and who is asleep.",
+          "A sleeping pet does not let you touch it. Petting, leash, holding, treats, brush and the rest do not work, and the game warns that it is asleep. If you insist, it may wake up grumpy, growl (the cat also hisses) and move away, a bit less happy and trusting you a bit less. Calm or affectionate pets put up with more; shy and energetic ones wake up grumpy more easily.",
+          "Pets know you: when you come home from the street, the ones that trust you come running to greet you at the door.",
+          "Pets know where everything in the house is: bowls, toys, beds, the sofa and the litter box. If you move something without them seeing, they go to the usual spot, sniff around and find it in the new place. They remember this even after you close the game.",
+          "Enter now only does the main action of a thing: on your pet, petting; on the sofa, sitting; on the bed, lying down; on the TV, turning it on or off; on the tap, opening or closing it; on a person, talking.",
+          "The pet's details, which used to be on Shift + Enter, are now in its menu (See how it is).",
+          "Offline, time stops while the game is closed. Pets do not get hungry or thirsty with the game closed, and the game time continues from where it stopped when you open it again. In the online game, which is still to come, city time will always keep going.",
+          "Pets play much more with toys: the dog with the ball and the rope, the cat with the toy mouse and the chew toy. They prefer the nearest toy, rest less between games, and after sleeping they soon want to play.",
+          "The G whistle no longer wakes up a sleeping pet.",
+          "The map help (F1) explains the new keys.",
+          "Pets play often again with the chew toys, balls and other toys."
         ]
       },
       "arquivos": {
@@ -146,6 +195,21 @@
           "A ajuda (F1) do mapa explica as teclas novas, as interações e a escada.",
           "No sofá e no banco, o Enter abre as interações, com a opção de sentar. Sentado, Enter levanta.",
           "A mensagem ao entrar no jogo não diz mais que a cidade ainda está sendo construída."
+        ],
+        "en": [
+          "The wall warning is back: when walking, about 3 meters from a wall ahead, a tone plays that gets higher the closer you get and lower the farther away you are. It plays with the radar on or off.",
+          "Enter opens the interactions of the selected thing: what you can do with it (sit, turn on the TV, pick up the toy, open the gate...) and Details, which says what it is, where it is and how it is.",
+          "In your pet's menu, you can now also put the leash on or take it off and pick it up or put it down. \"See details\" says how it is.",
+          "Shift + Enter directly says the details of the nearest pet. If none is nearby, it does nothing.",
+          "Tab, with nothing selected, says the things nearest to you, up to 30 meters.",
+          "Pets go up and down the stairs on their own: when they pass near them, to stay close to you when you are on the other floor, or answering the whistle (G) when no pet is on your floor. The game tells you when a pet goes up, comes down or reaches you.",
+          "New category, House: the house doors, the garage door and the stairs.",
+          "Bowls take up space: you cannot walk over them, and the game says the bowl's name when you bump into one.",
+          "Bowls stand in a row in the kitchen, against the wall: facing them, water is on the right and food on the left. The existing ones were arranged this way, and new ones join the row. If you take a bowl to another room, it is still there when you come back to the game.",
+          "New map keys: A and D turn left and right (before, Shift with the arrows); K and L go through the things in the place (before J and K); I and O change the category (before U and I); Control + R turns the radar on and off (before A); J puts the leash on and takes it off (before L); P opens the list of your pets (before Shift + Enter).",
+          "The map help (F1) explains the new keys, the interactions and the stairs.",
+          "On the sofa and the bench, Enter opens the interactions, with the option to sit. When seated, Enter stands up.",
+          "The message when entering the game no longer says the city is still being built."
         ]
       },
       "arquivos": {
@@ -181,6 +245,15 @@
           "Enter mexe na coisa que você escolheu com J e K, se ela está ao alcance da mão. Se não está, continua sendo a mais perto de você.",
           "Os pets de raça que você já adotou ganham a voz da raça deles. Os sem raça definida continuam com a mesma voz.",
           "A Luna e o Thor continuam sempre na loja; os outros animais são sorteados entre todas as raças."
+        ],
+        "en": [
+          "The furniture at home is now useful. Get close and press Enter: TV: turns on and off. With it on, you rest three times faster sitting on the sofa, and pets near it get happier; fridge: a glass of cold water (a little energy, once a minute) or a snack from what you bought; stove: cooks the food, which gives half again as much energy; table: eating at the table gives a bit more energy; shower: a shower restores energy, once every 5 minutes; wardrobe: with a toy in hand, Enter puts it away; with nothing in hand, the menu shows the stored toys to take out. What is stored stays there when you come back to the game; pet bed and doghouse: call a tired pet to rest there; toilet and garage door: flush, open and close.",
+          "New categories on U and I: toys, food and water, rest, appliances and plants. Categories with nothing in the place where you are are skipped.",
+          "New breeds at Animais & Vida: cats: Maine Coon, Ragdoll, Bengal, British Shorthair and Sphynx; dogs: Golden Retriever, German Shepherd, French Bulldog, Shih Tzu, Border Collie, Yorkshire, Siberian Husky, Pinscher, Chihuahua and Rottweiler; and new colors for them.",
+          "Each breed has its own voice: the Chihuahua has a thin bark, the Rottweiler a very deep one, the Husky and the Beagle howl, and each cat breed has its own meow. The animal's description at the shop says what its voice is like.",
+          "Enter acts on the thing you selected with J and K, if it is within reach. If not, it is still the one nearest to you.",
+          "Purebred pets you already adopted get their breed's voice. Those with no defined breed keep the same voice.",
+          "Luna and Thor are always at the shop; the other animals are drawn from all breeds."
         ]
       },
       "arquivos": {
@@ -210,6 +283,9 @@
       "novidades": {
         "pt-BR": [
           "O radar não repete mais os sons quando você vira. Ele lembra o que já tinha em cada direção: depois de virar, só toca o que é novo, e uma parede ou um móvel que acabou de tocar não toca de novo."
+        ],
+        "en": [
+          "The radar no longer repeats sounds when you turn. It remembers what was already in each direction: after turning, it only plays what is new, and a wall or piece of furniture that just played does not play again."
         ]
       },
       "arquivos": {
@@ -250,6 +326,20 @@
           "As salas de teste saíram do menu que aparece depois de entrar na conta.",
           "O menu do Esc ganhou \"Sair para o menu da conta sem salvar\". Ele pede Enter duas vezes, para não sair sem querer.",
           "As ajudas do mapa (F1) e do inventário falam das guias, dos brinquedos e dos truques."
+        ],
+        "en": [
+          "Leashes for walking more than one pet: Animais & Vida sells the double leash (for 2 pets) and the coupler leash (for 3); in the inventory, Enter on a leash chooses which one to use; with the double or triple leash, each L puts the leash on one more pet, and they walk in a line behind you, along the street and through doors.",
+          "New toys at the shop: the rope (for dogs) and the cloth mouse with a bell (for cats). The rope goes to the back yard and the mouse to the living room.",
+          "Throw the toy for the pet to fetch: Enter on the ball, the rope or the mouse picks the toy up; with it in hand, Enter throws it forward, in the direction you are facing; a pet runs after it and brings it back to your feet. The dog prefers the ball and the rope; the cat, the mouse. A pet that does not like that toy much sometimes ignores it; with the rope, the dog does not let go: you play tug of war.",
+          "On their own, pets also play with the new toys: the dog shakes the rope and carries it around, and the cat pounces on the mouse and chases it.",
+          "Tricks: in the pet's menu, \"Tricks\" teaches sit, lie down and shake: each success while the pet is learning earns a treat, if you have one. Treats teach the most; without one, only praise, which teaches less; getting it wrong also teaches a little: it is the repetition; each personality learns at its own pace, and cats learn more slowly; after a few tries in a row, the pet gets tired of the lesson and needs a break; sad or not trusting you, it does not want a lesson.",
+          "Walks are more lively: the pet finds smells along the way: bread from the bakery, the shop door, the flowers in the square, the trail of a dog that passed by; Mrs. Célia walks with Bidu, and Mr. Raimundo with Pipoca. When your pet gets close, they meet.",
+          "Friendships and fights: depending on each one's personality, animals sniff each other, play, bark or don't get along. Each meeting the friendship grows (or not), and those who become friends play together. This applies to the neighborhood dogs and to your pets at home.",
+          "Matted fur itches: if the coat is not brushed, the pet scratches itself on the furniture.",
+          "New sounds for throwing the toy, the rope, tug of war, the mouse's bell, sniffing, growls, the cat hissing and scratching.",
+          "The test rooms were removed from the menu that appears after logging in.",
+          "The Escape menu got \"Leave to the account menu without saving\". It asks for Enter twice, so you do not leave by accident.",
+          "The map (F1) and inventory help talk about leashes, toys and tricks."
         ]
       },
       "arquivos": {
@@ -297,6 +387,27 @@
           "O assobio é novo, com quatro jeitos de assobiar.",
           "A bola tem sons novos: borracha no chão, quicando leve, macia na grama, e uma bolinha que apita quando o pet pega na boca.",
           "Trocados: lata, iogurte, queijo, pão, biscoito, ração e sabão no mercado; virar carta, aviso de tempo e fim do turno nos trabalhos; o cliente chegando na padaria; o gato e o cachorro no reflexo dos bichinhos."
+        ],
+        "en": [
+          "You have energy: Shift with the up arrow runs, and running uses energy; working and playing also tire you; standing still does not; eating and lying in bed restore energy, and sitting on the sofa or a bench does too, more slowly; when tired, you walk more slowly, but never stop; the E key says how much energy you have; at the market job, with lots of energy the shift gets extra time, and very tired it loses a bit.",
+          "You also have tastes in food: each character loves two foods and dislikes one. Food you love gives more energy.",
+          "The house is much bigger: wider living room, bedroom, kitchen and bathroom, with room for pets to run; a garage with a door and a driveway; a corridor along the side of the house and a large back yard, with a tree, a bench and plants; stairs in the corner of the living room, leading to a large upstairs, still empty.",
+          "The house now needs care: Enter on a bowl opens its menu: fill it with the food you choose, or pick up the bowl; with the bowl or the watering can in hand, Enter on a tap or sink turns the water on and off. The bowl fills with water, and a dirty bowl gets washed (with soap it gets spotless; with water only, it improves a bit); if you leave the tap running for nothing, the water keeps running and the game warns that you are wasting it; plants need water. Without water they wilt, and after a few days they dry out, and pets lose their shade; bowls get dirty with every meal, and pets do not like eating from a dirty dish; a dirty pet, dirty bowls and poop around the house raise the risk of illness.",
+          "Poop and litter box: cats use the litter box; dogs, the grass in the back yard or garden; Enter picks up poop and cleans the litter box; if the box is too full, the cat goes outside it.",
+          "Pet hygiene, in the pet's menu (Enter near it): a bath at home, at the back yard tap, in the tub (if you buy one) or dry, with foam; each pet prefers a type of bath, and most cats do not like water; brushing the coat and trimming nails; the pet's menu says its mood, energy and whether it is clean, with a nice coat and good nails.",
+          "Pets have energy and mood: playing and walking tire them; when tired, they walk more slowly and go to sleep; they sleep where they prefer: on the bed, the pet bed, the doghouse, the sofa or the floor; in the heat, they lie in the shade of trees and plants.",
+          "New foods at Animais & Vida, with different flavors: pouches, pâté, puppy food, light food and boiled chicken. Each pet has a favorite food and one it dislikes.",
+          "New dishes at Animais & Vida: a small plate, a water fountain and a raised bowl. Each pet prefers one type.",
+          "More things at Animais & Vida: bathtub, soft pet bed, large doghouse, litter box, shampoo, dry bath foam, brush and nail clipper.",
+          "Tag in the back yard: in the pet's menu, in the back yard, choose play. The pet runs off with a beep; chase it and get next to it to catch it. It is happy, win or lose.",
+          "People in the city have routines: Mrs. Célia walks on your street in the morning and near the square in the late afternoon; Ana, the mail carrier, delivers letters near the market in the morning, has lunch at the bakery and passes by your street in the afternoon; Mr. José fishes at the beach early in the morning and in the afternoon, and stops by the bakery late in the morning; at night, each one is at home; Mr. Antônio, the manager, goes out for lunch at noon, and Mr. Jorge, the baker, sometimes goes to the oven inside.",
+          "When you bump into pets more than 5 times in a row, the ones nearby move away and make room for a while.",
+          "The House Village has bigger lots, the size of your new house.",
+          "The map F1 help explains running, energy, the tap, bowls, plants and the stairs.",
+          "New: tap, water filling, washing, brushing, watering, litter box, picking up poop, trimming nails and the sleeping pet.",
+          "The whistle is new, with four ways of whistling.",
+          "The ball has new sounds: rubber on the floor, a light bounce, soft on the grass, and a ball that squeaks when the pet catches it in its mouth.",
+          "Replaced: can, yogurt, cheese, bread, cookie, pet food and soap at the market; card flip, time warning and end of shift at the jobs; the customer arriving at the bakery; the cat and the dog in the critter reflex game."
         ]
       },
       "arquivos": {
@@ -335,6 +446,18 @@
           "A ajuda do F1 no mapa explica isso.",
           "Os testes técnicos e as salas de som saíram do menu de opções.",
           "Novos: freio, batida, choro de cachorro e de gato, porta do carro e o carro andando."
+        ],
+        "en": [
+          "In the city, the game says the ground when it changes: sidewalk, \"on the asphalt of Rua das Gaivotas\", crosswalk, grass, dirt and sand.",
+          "At the edge of the sidewalk, the game says where the nearest crosswalk is, in meters and in which direction.",
+          "You can turn off the ground announcements in the options.",
+          "If a car hits a small pet, a narrated scene plays, with sounds: the brakes, the crash and the pet crying; the driver helps and takes you to Animais & Vida; Dr. Helena treats the injury; the bill, 90 coins, comes to you (or whatever you have, if less); you end up in the clinic, with the pet on the leash; it is scared for a while.",
+          "The city got the House Village, near home: lots of the same size, with a wall and a gate on the sidewalk. For now they are empty; the houses arrive in the next versions.",
+          "You can cross the street anywhere again. Outside the crosswalk: cars honk and go around you in the other lane, slowly, when it is clear; if it is not clear, they stop before you and honk; a small pet is sometimes seen too late by the driver.",
+          "The crosswalk is still the safe place, with the pedestrian signal.",
+          "The map F1 help explains this.",
+          "Technical tests and sound rooms were removed from the options menu.",
+          "New: brakes, crash, dog and cat crying, car door and the car driving."
         ]
       },
       "arquivos": {
@@ -386,6 +509,31 @@
           "Ração e petisco de marcas diferentes contam juntos para encher a tigela e dar na mão.",
           "A consulta com a Dra. Helena agora diz o que o pet tem, em vez de só curar tudo.",
           "Enter perto de um pet que está ao lado de um banco ou sofá agora fala com o pet, em vez de sentar."
+        ],
+        "en": [
+          "Pause menu on Escape, inside the game: continue, save, options, update, leave to the account menu and quit the game.",
+          "Shift + Enter opens the list of your pets: where each one is, how it is, whether it is sick and its personality. Arrows move, Escape closes.",
+          "G is smarter: with a pet less than 5 meters away, it pets it; farther away, you whistle and call the nearest pet; up to 15 meters it comes easily, if it trusts you and feels like it; farther is much harder, and depends on its personality; when it arrives, it gets petted.",
+          "Q picks up a small pet, and puts it down again. Held in your arms, it goes with you through doors. On the street and in shops, it only gets down if it is on the leash.",
+          "Mercado Aurora has an inside, with 6 aisles, each with its own sound: dairy, bakery, cleaning, drinks, produce and pet; Enter on a shelf shows the products, and each product has its own sound; Enter or right arrow puts it in the basket, left arrow takes it out; at the checkout, Bia scans everything (beep, beep) and you pay all at once; there is food and drink for you and cheaper brands of pet food and treats.",
+          "Stocker job at the market, at any time, with Mr. Antônio, the manager: if he went to the stockroom, leave your name on the job board and start; part 1, the pairs memory game: a grid of cards, each with the sound of a product; when you make a pair, choose the right aisle; the wrong one takes 5 seconds off; 6 stages, each with more cards and more time; T says the time left, and the game warns at 1 minute, 30 and 10 seconds; part 2, arranging a shelf: by the labels, grouping identical items, or by the manager's list (one mode per shift); at the end, the manager says how it went and pays a fixed wage of 25 coins and a bonus of 20 to 150.",
+          "Padaria Estrela has an inside, with the counter, Mr. Jorge, the display case and the ovens: buy bread rolls, cake and donuts for you, and biscuits for pets; counter job: the customer orders, you find the product in the display case by its sound, choose how many and hand it over; being quick gives a bigger tip; oven job: the oven game from 0.8, now inside.",
+          "At Animais & Vida, Marta: sells premium cat and dog food, which pets like more; bathes the pet that came with you (25 coins): dogs love it, cats put up with it; has a new job, the critter reflex game: a critter appears on the left or right, with its sound, and you press the arrow on the right side. Hits in a row are worth more.",
+          "Illnesses that need medicine: a neglected pet can catch a cold, worms or a skin infection; Dr. Helena says what the illness is, the medicine, how many doses and how often; the medicine costs money, and you give it in the pet's menu, one dose at a time.",
+          "People around the city: Mrs. Célia, Mr. Raimundo, Ana the mail carrier and Mr. José the fisherman walk along the sidewalks near home, the market and the bakery. Enter near a person talks to them. They have their own category on J and K (U and I).",
+          "Praça das Gaivotas, near home, with grass, dirt paths, benches, a fountain and a garden.",
+          "Food and drink in the inventory (X): Enter eats or drinks.",
+          "The new version notice, when the game opens, now has three options: Update now, See changes and Skip version. A skipped version no longer notifies you, but stays in the Update menu to install whenever you want.",
+          "The radar moved from Q to A. If you had the radar on Q, it changes to A by itself; other keys you changed stay as they are.",
+          "Escape in the game no longer goes straight to the menu: it opens the pause menu.",
+          "A pet that runs away acts according to its personality: curious, energetic and playful pets explore the sidewalks, slowly; shy, calm and affectionate ones stay in one place: under a bench in the square or in the garden.",
+          "When a pet runs away, its trust in you goes back to zero.",
+          "Winning it back takes food in your hand first; petting only works if you are calm: come close and stand still next to it for a while. Hurried petting scares it.",
+          "The streets are busy: you can only cross at the crosswalk. Outside the crosswalk, the game warns you and does not let you step onto the asphalt. Pets do not walk on the asphalt either.",
+          "The checkout beep memory game was removed: the stocker job replaces it.",
+          "Pet food and treats of different brands count together to fill the bowl and to give by hand.",
+          "The checkup with Dr. Helena now says what the pet has, instead of just curing everything.",
+          "Enter near a pet that is next to a bench or sofa now talks to the pet, instead of sitting."
         ]
       },
       "arquivos": {
