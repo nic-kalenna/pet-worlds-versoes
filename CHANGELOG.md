@@ -2,6 +2,11 @@
 
 Este arquivo lista, versão por versão, o que entrou, o que mudou e o que foi corrigido. A mais nova fica no alto. As versões antigas, com os arquivos para baixar, ficam nas releases do GitHub.
 
+## 0.14.1: o servidor central, 01/12/2026
+
+### Mudou
+- O jogo já conhece o servidor do Pet Worlds: em **Servidor**, criar a conta e entrar não perguntam mais o endereço. Quem já ligou o perfil na 0.14.0 continua entrando sozinho, sem fazer nada.
+
 ## 0.14.0: o primeiro servidor, chat e equipe, 01/12/2026
 
 ### Novo

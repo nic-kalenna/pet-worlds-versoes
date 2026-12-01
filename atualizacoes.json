@@ -2,6 +2,41 @@
   "formato": 1,
   "versoes": [
     {
+      "versao": "0.14.1",
+      "data": "2026-12-01",
+      "novidades": {
+        "pt-BR": [
+          "O jogo já conhece o servidor do Pet Worlds: em Servidor, criar a conta e entrar não perguntam mais o endereço. Quem já ligou o perfil na 0.14.0 continua entrando sozinho, sem fazer nada."
+        ],
+        "en": [
+          "The game already knows the Pet Worlds server: in Server, creating an account and signing in no longer ask for the address. Profiles linked in 0.14.0 keep signing in by themselves, with nothing to do."
+        ],
+        "es": [
+          "El juego ya conoce el servidor de Pet Worlds: en Servidor, crear la cuenta y entrar ya no piden la dirección. Los perfiles vinculados en la 0.14.0 siguen entrando solos, sin hacer nada."
+        ]
+      },
+      "arquivos": {
+        "windows": {
+          "nome": "PetWorlds-0.14.1-windows.zip",
+          "url": "https://github.com/nic-kalenna/pet-worlds-versoes/releases/download/v0.14.1/PetWorlds-0.14.1-windows.zip",
+          "sha256": "f083f046717b6289d56d106405930f0156f39137fd7a3793f9eecc886fde8548",
+          "tamanho": 155636134
+        },
+        "linux": {
+          "nome": "PetWorlds-0.14.1-linux.zip",
+          "url": "https://github.com/nic-kalenna/pet-worlds-versoes/releases/download/v0.14.1/PetWorlds-0.14.1-linux.zip",
+          "sha256": "d02f93b29c551f211dfdc8be4a87403247da1682e47a357d56059609dcc59130",
+          "tamanho": 143232834
+        },
+        "android": {
+          "nome": "PetWorlds-0.14.1-android.apk",
+          "url": "https://github.com/nic-kalenna/pet-worlds-versoes/releases/download/v0.14.1/PetWorlds-0.14.1-android.apk",
+          "sha256": "9398b737a90a70675ebc6a49646a028de06faace25558ebc67c96b823e61106f",
+          "tamanho": 129135473
+        }
+      }
+    },
+    {
       "versao": "0.14.0",
       "data": "2026-12-01",
       "novidades": {
