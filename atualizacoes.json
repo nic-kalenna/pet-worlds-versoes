@@ -2,6 +2,53 @@
   "formato": 1,
   "versoes": [
     {
+      "versao": "0.14.2",
+      "data": "2026-12-01",
+      "novidades": {
+        "pt-BR": [
+          "Trocar o nome do personagem: no menu Servidor, \"Mudar o nome do personagem\", ou /rename NomeNovo no chat. O pedido vai para a equipe, e um moderador ou administrador aprova ou recusa no Shift + F12, em \"Pedidos de troca de nome\". O moderador e o administrador trocam o próprio nome na hora. O nome da conta nunca muda.",
+          "Ao criar a conta no servidor, o nome do personagem não vem mais escrito. Em branco, ele usa o nome do perfil.",
+          "O menu de testes do Shift + F12 agora é só do administrador. Para quem não é da equipe, a tecla não faz nada.",
+          "Online, todo mundo saía de casa na mesma porta da Rua das Gaivotas. Agora a sua casa sai no portão do seu lote na Vila das Casas, e o portão leva para dentro dela.",
+          "O servidor mostrava a data da lista de contas no formato mês/dia e com 3 horas de diferença."
+        ],
+        "en": [
+          "Change your character's name: in the Server menu, \"Change the character name\", or /rename NewName in the chat. The request goes to the staff, and a moderator or administrator approves or declines it on Shift + F12, in \"Name change requests\". Moderators and administrators change their own name right away. The account name never changes.",
+          "When creating the server account, the character name no longer comes pre-filled. Left blank, it uses the profile name.",
+          "The test menu on Shift + F12 is now for administrators only. For anyone not on the staff, the key does nothing.",
+          "Online, everyone left their house through the same door on Gaivotas Street. Now your house opens onto the gate of your lot in the House Village, and the gate leads inside it.",
+          "The server showed the date in the account list as month/day and 3 hours off."
+        ],
+        "es": [
+          "Cambiar el nombre del personaje: en el menú Servidor, \"Cambiar el nombre del personaje\", o /rename NombreNuevo en el chat. El pedido va al equipo, y un moderador o administrador lo aprueba o lo rechaza en Shift + F12, en \"Pedidos de cambio de nombre\". El moderador y el administrador cambian su propio nombre al instante. El nombre de la cuenta nunca cambia.",
+          "Al crear la cuenta en el servidor, el nombre del personaje ya no viene escrito. En blanco, usa el nombre del perfil.",
+          "El menú de pruebas de Shift + F12 ahora es solo del administrador. Para quien no es del equipo, la tecla no hace nada.",
+          "En línea, todos salían de casa por la misma puerta de la calle de las Gaviotas. Ahora tu casa sale al portón de tu lote en la Villa de las Casas, y el portón lleva adentro.",
+          "El servidor mostraba la fecha de la lista de cuentas como mes/día y con 3 horas de diferencia."
+        ]
+      },
+      "arquivos": {
+        "windows": {
+          "nome": "PetWorlds-0.14.2-windows.zip",
+          "url": "https://github.com/nic-kalenna/pet-worlds-versoes/releases/download/v0.14.2/PetWorlds-0.14.2-windows.zip",
+          "sha256": "28ecc31e8a98218b71951ae1b0cda5e73ba2d6a31294e309d81e2c067d55a601",
+          "tamanho": 155644610
+        },
+        "linux": {
+          "nome": "PetWorlds-0.14.2-linux.zip",
+          "url": "https://github.com/nic-kalenna/pet-worlds-versoes/releases/download/v0.14.2/PetWorlds-0.14.2-linux.zip",
+          "sha256": "d008b1cfcde8fab9388e3d18b3a269321eaa1eeb9ffbfdb43da1e1eaff283bc1",
+          "tamanho": 143241314
+        },
+        "android": {
+          "nome": "PetWorlds-0.14.2-android.apk",
+          "url": "https://github.com/nic-kalenna/pet-worlds-versoes/releases/download/v0.14.2/PetWorlds-0.14.2-android.apk",
+          "sha256": "2576ffb7dc807827b9eb0b5b5ac325656194d22a3b44cada1cb434db186a14ec",
+          "tamanho": 129143768
+        }
+      }
+    },
+    {
       "versao": "0.14.1",
       "data": "2026-12-01",
       "novidades": {
