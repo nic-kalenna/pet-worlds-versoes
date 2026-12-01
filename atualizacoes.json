@@ -2,6 +2,77 @@
   "formato": 1,
   "versoes": [
     {
+      "versao": "0.15.0",
+      "data": "2026-12-01",
+      "novidades": {
+        "pt-BR": [
+          "A loja Animais & Vida nunca fica vazia, online e offline. Com menos de 2 pets, chegam novos na hora; depois, chega um a cada 10 minutos, até 12, com raças, idades e jeitos variados (às vezes filhotes). Quem está na loja ouve a chegada; online, o aviso também fica no chat local.",
+          "Os portões da Vila das Casas dizem \"Casa de fulano\". Quando o dono não está conectado, dizem \"Casa de fulano, indisponível no momento\". Enter no portão de outra pessoa abre \"Tocar a campainha\" e \"Deixar um bilhete na porta\". Conectado, o dono ouve a campainha na hora; fora, fica sabendo ao entrar quantas vezes tocaram e quem foi, e lê os bilhetes (que ficam no histórico das mensagens privadas).",
+          "Online, a hora do dia e o clima são os do servidor (horário de Brasília), iguais para todos. Offline, cada jogo continua com a sua hora e o seu clima.",
+          "As frases da hora: online, a cada hora cheia do servidor, o jogo fala uma frase do momento do dia, como \"está amanhecendo\", \"está na hora do almoço\", \"está ficando tarde\" ou \"está anoitecendo\". São 20 para a manhã, 20 para a tarde e 20 para a noite, nos três idiomas, e combinam com o tempo (sem \"o sol está a pino\" na chuva). A tecla T também diz a frase, junto com a hora e o clima.",
+          "F2 diz o ping (o tempo que o servidor leva para responder).",
+          "A conta segura: A senha precisa ter pelo menos 6 caracteres, com letras e números. Depois de 5 senhas erradas, a conta fica 5 minutos bloqueada. A cada erro, o jogo diz quantas tentativas faltam. No menu Servidor: \"Trocar a senha\" (este aparelho continua entrando sozinho; os outros pedem a senha nova) e \"Esqueci a senha\", com um código de recuperação. O código de recuperação vale 24 horas. A equipe cria com /recoverycode nome: se a conta tem e-mail e o servidor tem o envio configurado, o código vai por e-mail e ninguém da equipe vê; se não, ele aparece para quem pediu, que manda por mensagem privada. Quando a conta entra por um aparelho novo, o jogo avisa na próxima vez que você entrar pelo seu aparelho de sempre. Se o nome da conta já existe no servidor, o aviso sugere um nome livre (por exemplo, luna2). Os saves no aparelho e as contas no servidor ficam criptografados. Os saves antigos abrem normalmente e são criptografados na próxima gravação.",
+          "Para o administrador: /reboot minutos mensagem (e /shutdown) avisa todos com a sua mensagem e reinicia depois do tempo. pet-worlds-server password conta, só no computador do servidor, troca a senha de uma conta de administrador sem mostrar a senha na tela.",
+          "O menu inicial: sem nenhuma conta, começa em \"Criar conta\". Com conta, a ordem é \"Jogar online\", \"Jogar offline\" e \"Criar conta\". Jogar offline não conecta ao servidor; jogar online entra sozinho na conta ligada, ou abre o menu do servidor para criar ou entrar.",
+          "Volume e velocidade da voz passaram para Shift + F2 a Shift + F5.",
+          "[ e ] param na primeira e na última sala do chat, com o som de borda, em vez de dar a volta.",
+          "Conectado ao servidor, o menu do Esc não tem mais \"Sair sem salvar\": online, o jogo sempre salva.",
+          "O Shift + F12 do moderador e do construtor abre direto o menu deles (moderação ou construção). Só o administrador tem o menu de testes.",
+          "O F6 dava erro quando havia um pedido de amizade, e o pedido não aparecia na lista."
+        ],
+        "en": [
+          "The Animals & Life shop is never empty, online or offline. With fewer than 2 pets, new ones arrive right away; after that, one arrives every 10 minutes, up to 12, with different breeds, ages and personalities (sometimes babies). Anyone in the shop hears them arrive; online, the notice also goes to the local chat.",
+          "The House Village gates say \"Someone's house\". When the owner isn't connected, they say \"Someone's house, unavailable right now\". Enter on someone else's gate opens \"Ring the doorbell\" and \"Leave a note on the door\". If connected, the owner hears the doorbell right away; if not, they learn on login how many times it rang and who rang, and read the notes (kept in the private message history).",
+          "Online, the time of day and the weather come from the server (Brasília time), the same for everyone. Offline, each game keeps its own time and weather.",
+          "Time-of-day phrases: online, at every full hour of the server, the game says a phrase about the moment of the day, like \"dawn is breaking\", \"it's lunchtime\", \"it's getting late\" or \"night is falling\". There are 20 for the morning, 20 for the afternoon and 20 for the night, in all three languages, and they match the weather. The T key also says the phrase, with the time and the weather.",
+          "F2 says the ping (how long the server takes to answer).",
+          "A safer account: passwords need at least 6 characters, with letters and numbers. After 5 wrong passwords, the account is locked for 5 minutes, and each mistake says how many tries are left. In the Server menu: \"Change password\" and \"I forgot my password\", with a recovery code valid for 24 hours that staff create with /recoverycode (sent by email if the account has one and the server is set up for it; otherwise staff send it by private message). The game warns you when your account was used on a new device. If the account name already exists, the server suggests a free one (like luna2). Saves on the device and accounts on the server are encrypted; old saves still open and are encrypted on the next save.",
+          "For the administrator: /reboot minutes message (and /shutdown) tells everyone your message and restarts after the time. pet-worlds-server password account, only on the server computer, changes an administrator account's password without showing it.",
+          "The main menu: with no account, it starts with \"Create account\". With an account, the order is \"Play online\", \"Play offline\" and \"Create account\". Playing offline doesn't connect to the server; playing online signs in to the linked account by itself, or opens the server menu to create one or sign in.",
+          "Voice volume and speed moved to Shift + F2 to Shift + F5.",
+          "[ and ] stop at the first and last chat room, with the edge sound, instead of wrapping around.",
+          "When connected to the server, the Esc menu no longer has \"Quit without saving\": online, the game always saves.",
+          "Shift + F12 for moderators and builders opens their own menu directly (moderation or building). Only the administrator has the test menu.",
+          "F6 gave an error when there was a friend request, and the request didn't show in the list."
+        ],
+        "es": [
+          "La tienda Animales y Vida nunca se queda vacía, en línea o sin conexión. Con menos de 2 mascotas, llegan nuevas enseguida; después, llega una cada 10 minutos, hasta 12, con razas, edades y personalidades variadas (a veces cachorros). Quien está en la tienda oye la llegada; en línea, el aviso también va al chat local.",
+          "Las puertas de la Villa de las Casas dicen \"Casa de fulano\". Cuando el dueño no está conectado, dicen \"Casa de fulano, no disponible en este momento\". Enter en la puerta de otra persona abre \"Tocar el timbre\" y \"Dejar una nota en la puerta\". Conectado, el dueño oye el timbre enseguida; si no, al entrar sabe cuántas veces tocaron y quién, y lee las notas (que quedan en el historial de mensajes privados).",
+          "En línea, la hora del día y el clima son los del servidor (hora de Brasilia), iguales para todos. Sin conexión, cada juego sigue con su hora y su clima.",
+          "Frases de la hora: en línea, a cada hora en punto del servidor, el juego dice una frase del momento del día, como \"está amaneciendo\", \"es la hora del almuerzo\", \"se está haciendo tarde\" o \"está anocheciendo\". Hay 20 para la mañana, 20 para la tarde y 20 para la noche, en los tres idiomas, y combinan con el clima. La tecla T también dice la frase, con la hora y el clima.",
+          "F2 dice el ping (cuánto tarda el servidor en responder).",
+          "Una cuenta más segura: la contraseña necesita al menos 6 caracteres, con letras y números. Tras 5 contraseñas equivocadas, la cuenta se bloquea 5 minutos, y cada error dice cuántos intentos quedan. En el menú Servidor: \"Cambiar la contraseña\" y \"Olvidé la contraseña\", con un código de recuperación de 24 horas que el equipo crea con /recoverycode (por correo si la cuenta tiene uno y el servidor está configurado; si no, el equipo lo envía por mensaje privado). El juego avisa cuando tu cuenta entró desde un dispositivo nuevo. Si el nombre de la cuenta ya existe, el servidor sugiere uno libre (como luna2). Las partidas en el dispositivo y las cuentas en el servidor quedan cifradas; las partidas antiguas abren igual y se cifran al guardar.",
+          "Para el administrador: /reboot minutos mensaje (y /shutdown) avisa a todos con tu mensaje y reinicia después del tiempo. pet-worlds-server password cuenta, solo en la computadora del servidor, cambia la contraseña de una cuenta de administrador sin mostrarla.",
+          "El menú principal: sin ninguna cuenta, empieza con \"Crear cuenta\". Con cuenta, el orden es \"Jugar en línea\", \"Jugar sin conexión\" y \"Crear cuenta\". Jugar sin conexión no se conecta al servidor; jugar en línea entra solo en la cuenta vinculada, o abre el menú del servidor para crear una o entrar.",
+          "El volumen y la velocidad de la voz pasaron a Shift + F2 hasta Shift + F5.",
+          "[ y ] se detienen en la primera y la última sala del chat, con el sonido de borde, en vez de dar la vuelta.",
+          "Conectado al servidor, el menú de Esc ya no tiene \"Salir sin guardar\": en línea, el juego siempre guarda.",
+          "El Shift + F12 de moderadores y constructores abre directamente su propio menú (moderación o construcción). Solo el administrador tiene el menú de pruebas.",
+          "F6 daba error cuando había una solicitud de amistad, y la solicitud no aparecía en la lista."
+        ]
+      },
+      "arquivos": {
+        "windows": {
+          "nome": "PetWorlds-0.15.0-windows.zip",
+          "url": "https://github.com/nic-kalenna/pet-worlds-versoes/releases/download/v0.15.0/PetWorlds-0.15.0-windows.zip",
+          "sha256": "6afcc36f36c985cd7061289e52f80f3912394fdc26562d31f5f2298d72dc1658",
+          "tamanho": 155683756
+        },
+        "linux": {
+          "nome": "PetWorlds-0.15.0-linux.zip",
+          "url": "https://github.com/nic-kalenna/pet-worlds-versoes/releases/download/v0.15.0/PetWorlds-0.15.0-linux.zip",
+          "sha256": "12a3294d7704afcf761c2f468e2ee6cb8e698e523af5041297783c3ac0f220b5",
+          "tamanho": 143280461
+        },
+        "android": {
+          "nome": "PetWorlds-0.15.0-android.apk",
+          "url": "https://github.com/nic-kalenna/pet-worlds-versoes/releases/download/v0.15.0/PetWorlds-0.15.0-android.apk",
+          "sha256": "97cf0f914a080361c1641ecb024e9d25be480382f4a46b692ff6e1216c6c0dc1",
+          "tamanho": 129189133
+        }
+      }
+    },
+    {
       "versao": "0.14.2",
       "data": "2026-12-01",
       "novidades": {
