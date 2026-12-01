@@ -2,6 +2,74 @@
   "formato": 1,
   "versoes": [
     {
+      "versao": "0.14.0",
+      "data": "2026-12-01",
+      "novidades": {
+        "pt-BR": [
+          "O jogo online. Num servidor do Pet Worlds, várias pessoas andam juntas pela Cidade Beramar, se ouvem andando e conversam. O jogo continua funcionando igual sem servidor. No menu da conta, Servidor cria uma conta num servidor ou entra numa que já existe. A conta fica ligada ao perfil, e o jogo entra sozinho das próximas vezes. A senha nunca fica guardada no jogo. Quem está perto aparece no mapa como uma pessoa, com o som dos passos. Enter ou Shift + Enter nela abre as opções. Na Vila das Casas, cada portão diz de quem é a casa: aberta, com a pessoa conectada, ou trancada. Quem está dentro de casa não aparece para ninguém.",
+          "O chat: ; escreve na sala do seu idioma (português, inglês ou espanhol). [ e ] trocam de sala: as 3 de idioma, a global (só para ler, com as mensagens de todas), a local, as mensagens privadas e, para a equipe, o chat da equipe. ç (ou o apóstrofo, nos teclados sem ç) escreve no chat local, só para quem está no mesmo lugar. /me faz um emote. / abre os sociais prontos, com som: rir, dar uma risadinha, acenar, bocejar, aplaudir, abraçar, torcer, assobiar, suspirar e pular de alegria, para ninguém ou para uma pessoa perto. vírgula e ponto andam pelas mensagens da sala, sem abrir o chat. Comandos com barra, em inglês: /help lista os que você pode usar.",
+          "O histórico do jogo: Page Up e Page Down voltam e avançam pelas últimas 200 mensagens que o jogo falou (o que os pets fizeram, os avisos, o chat). Shift + Page Up vai para a mais antiga e Shift + Page Down para a mais nova. Funciona também sem servidor.",
+          "F6: a lista de quem está conectado. Primeiro os convites e os pedidos de amizade, depois os amigos conectados, as outras pessoas e os amigos desconectados, com o \"visto por último\". Cada linha diz onde a pessoa está. Uma letra pula para o próximo nome com ela. Enter abre as opções: mensagem privada, convidar para onde você está ou para a frente da sua casa, estatísticas, amizade (por pedido), bloquear e denunciar.",
+          "Mensagem privada para quem está desconectado fica guardada e chega quando a pessoa entra. Um som e um aviso quando um amigo entra ou sai, que dá para desligar nas opções.",
+          "A equipe do servidor, com três cargos: administrador, moderador e construtor. Conectado, quem é da equipe tem no Shift + F12 o menu de administração: contas, denúncias, mapas, relatórios sobre a equipe, o registro das ações, o chat da equipe e o servidor. Todo castigo tem tempo (10 minutos, 1 hora, 1 dia ou para sempre), e o moderador não castiga a equipe.",
+          "Atualizações pelo servidor: /update diz o que há de novo, e /update sounds, /update languages ou /update all baixa só os sons ou os idiomas que mudaram, sem baixar o jogo inteiro.",
+          "O espanhol, no jogo todo.",
+          "O servidor é um programa separado, para o Debian, que quem joga não precisa baixar. Como instalar está em docs/servidor.md.",
+          "Todos os textos do jogo, inclusive os dos mapas, dos produtos e das raças, agora ficam nos arquivos de idioma.",
+          "As teclas de pontuação do chat valem pelo caractere que o teclado escreve: no teclado espanhol, o ; (Shift + vírgula) também abre o chat.",
+          "As senhas, nas caixas de texto, falam \"estrela\" em vez da letra."
+        ],
+        "en": [
+          "Online play. On a Pet Worlds server, several people walk together through Beramar City, hear each other's steps and talk. The game still works the same without a server. In the account menu, Server creates an account on a server or logs into an existing one; the account is linked to the profile and the game logs in by itself next time, and the password is never stored in the game. People nearby show up on the map as a person, with footsteps; Enter or Shift + Enter on them opens their options. In the Houses Village, each gate says whose house it is: open, with the person online, or locked. Whoever is inside their house is not shown to anyone.",
+          "Chat: ; writes in your language's room (Portuguese, English or Spanish), and [ and ] switch rooms: the 3 language rooms, the read-only global room, local chat, private messages and, for staff, the staff chat. ç (or the apostrophe, on keyboards without ç) writes in local chat, only for people in the same place, and /me makes an emote. / opens ready-made socials with sounds (laugh, giggle, wave, yawn, applaud, hug, cheer, whistle, sigh and jump for joy), for no one or for someone nearby. Comma and period move through the room's messages without opening the chat. Slash commands are in English, and /help lists the ones you can use.",
+          "Game history: Page Up and Page Down go back and forward through the last 200 messages the game spoke (what the pets did, notices, chat). Shift + Page Up goes to the oldest and Shift + Page Down to the newest. It also works without a server.",
+          "F6: the list of who is online. First invites and friend requests, then online friends, other people and offline friends, with \"last seen\". Each line says where the person is. A letter jumps to the next name starting with it. Enter opens the options: private message, invite to where you are or to the front of your house, stats, friendship (by request), block and report.",
+          "A private message to someone offline is kept and delivered when they log in. A sound and a notice when a friend logs in or out, which can be turned off in the options.",
+          "The server staff, with three roles: administrator, moderator and builder. While online, staff have the administration menu on Shift + F12: accounts, reports, maps, reports about staff, the action log, the staff chat and the server. Every punishment has a duration (10 minutes, 1 hour, 1 day or forever), and moderators cannot punish staff.",
+          "Updates through the server: /update says what is new, and /update sounds, /update languages or /update all downloads only the sounds or languages that changed, without downloading the whole game.",
+          "Spanish, in the whole game.",
+          "The server is a separate program for Debian, which players do not need to download.",
+          "All game texts, including those of the maps, products and breeds, now live in the language files.",
+          "The chat punctuation keys follow the character the keyboard types: on a Spanish keyboard, ; (Shift + comma) also opens the chat.",
+          "Passwords in text boxes say \"star\" instead of the letter."
+        ],
+        "es": [
+          "El juego en línea. En un servidor de Pet Worlds, varias personas caminan juntas por la Ciudad Beramar, oyen los pasos de las otras y conversan. El juego sigue funcionando igual sin servidor. En el menú de la cuenta, Servidor crea una cuenta en un servidor o entra en una que ya existe; la cuenta queda unida al perfil y el juego entra solo las próximas veces, y la contraseña nunca se guarda en el juego. Quien está cerca aparece en el mapa como una persona, con el sonido de sus pasos; Enter o Shift + Enter sobre ella abre las opciones. En la Villa de las Casas, cada portón dice de quién es la casa: abierta, con la persona conectada, o cerrada. Quien está dentro de su casa no aparece para nadie.",
+          "El chat: ; escribe en la sala de tu idioma (portugués, inglés o español), y [ y ] cambian de sala: las 3 de idioma, la global (solo para leer), el chat local, los mensajes privados y, para el equipo, el chat del equipo. ç (o el apóstrofo, en teclados sin ç) escribe en el chat local, solo para quien está en el mismo lugar, y /me hace un emote. / abre los sociales listos con sonido (reír, soltar una risita, saludar, bostezar, aplaudir, abrazar, animar, silbar, suspirar y saltar de alegría), para nadie o para una persona cerca. Coma y punto recorren los mensajes de la sala sin abrir el chat. Los comandos con barra están en inglés, y /help lista los que puedes usar.",
+          "El historial del juego: Re Pág y Av Pág retroceden y avanzan por los últimos 200 mensajes que el juego dijo (lo que hicieron las mascotas, los avisos, el chat). Shift + Re Pág va al más antiguo y Shift + Av Pág al más nuevo. También funciona sin servidor.",
+          "F6: la lista de quién está conectado. Primero las invitaciones y las solicitudes de amistad, después los amigos conectados, las otras personas y los amigos desconectados, con la última vez que se los vio. Cada línea dice dónde está la persona. Una letra salta al próximo nombre con ella. Enter abre las opciones: mensaje privado, invitar a donde estás o al frente de tu casa, estadísticas, amistad (por solicitud), bloquear y denunciar.",
+          "Un mensaje privado para quien está desconectado se guarda y llega cuando la persona entra. Un sonido y un aviso cuando un amigo entra o sale, que se puede apagar en las opciones.",
+          "El equipo del servidor, con tres cargos: administrador, moderador y constructor. Conectado, el equipo tiene en Shift + F12 el menú de administración: cuentas, denuncias, mapas, informes sobre el equipo, el registro de acciones, el chat del equipo y el servidor. Todo castigo tiene duración (10 minutos, 1 hora, 1 día o para siempre), y el moderador no castiga al equipo.",
+          "Actualizaciones por el servidor: /update dice lo que hay de nuevo, y /update sounds, /update languages o /update all descarga solo los sonidos o los idiomas que cambiaron, sin descargar el juego entero.",
+          "El español, en todo el juego.",
+          "El servidor es un programa aparte, para Debian, que los jugadores no necesitan descargar.",
+          "Todos los textos del juego, incluso los de los mapas, los productos y las razas, ahora están en los archivos de idioma.",
+          "Las teclas de puntuación del chat siguen el carácter que escribe el teclado: en el teclado español, ; (Shift + coma) también abre el chat.",
+          "Las contraseñas, en los cuadros de texto, dicen \"estrella\" en vez de la letra."
+        ]
+      },
+      "arquivos": {
+        "windows": {
+          "nome": "PetWorlds-0.14.0-windows.zip",
+          "url": "https://github.com/nic-kalenna/pet-worlds-versoes/releases/download/v0.14.0/PetWorlds-0.14.0-windows.zip",
+          "sha256": "13497c58ade33aa90d83205c28b350fe4d70c15745dbb65180aa8f1b80a80345",
+          "tamanho": 155635956
+        },
+        "linux": {
+          "nome": "PetWorlds-0.14.0-linux.zip",
+          "url": "https://github.com/nic-kalenna/pet-worlds-versoes/releases/download/v0.14.0/PetWorlds-0.14.0-linux.zip",
+          "sha256": "e5e870b3860be57e04d8f558e4818c3d369e225d31919c02e10bf90a6618da8a",
+          "tamanho": 143232652
+        },
+        "android": {
+          "nome": "PetWorlds-0.14.0-android.apk",
+          "url": "https://github.com/nic-kalenna/pet-worlds-versoes/releases/download/v0.14.0/PetWorlds-0.14.0-android.apk",
+          "sha256": "f2f3581317a3288a5b476a9106b8df64b6a2664bb4c9d409fc6a441faaca16e1",
+          "tamanho": 129131274
+        }
+      }
+    },
+    {
       "versao": "0.13.0",
       "data": "2026-11-18",
       "novidades": {
