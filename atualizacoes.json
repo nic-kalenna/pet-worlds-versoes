@@ -2,6 +2,56 @@
   "formato": 1,
   "versoes": [
     {
+      "versao": "0.15.1",
+      "data": "2026-12-01",
+      "novidades": {
+        "pt-BR": [
+          "O save nos dois lados: com a conta online, o jogo guarda o save no aparelho e manda uma cópia para o servidor. Jogando online, o save vai logo depois de cada vez que o jogo salva (no máximo de 20 em 20 segundos) e ao sair. Jogando offline, com o perfil ligado a uma conta, o save vai em segundo plano de 5 em 5 minutos, se algo mudou, e ao sair, sem você aparecer online. O servidor grava os saves a cada 10 minutos e quando o jogador sai. A chave de sessão do aparelho nunca vai para o servidor.",
+          "\"Qual save manter?\": se o save do aparelho e o do servidor forem diferentes (por exemplo, você jogou em outro aparelho), o jogo mostra os dois, com a data, os pets e as moedas, e você escolhe. O que sai fica guardado numa cópia, na pasta perfis/copias. Esc decide depois.",
+          "O menu novo de criar conta: nome da conta, nome do personagem, senha, repetir a senha, e-mail (opcional, para recuperar a senha), país (com \"Não informado\") e a caixa \"Marcar presença online\". Marcada, a conta é criada também no servidor, com o save igual nos dois lados; desmarcada, a conta fica só neste aparelho. Depois, \"Enviar\" ou \"Cancelar e voltar\".",
+          "O seu status: online (o padrão ao entrar), ausente ou não perturbe. Muda no menu Servidor ou com /online, /away e /dnd. Em não perturbe, as mensagens privadas chegam em silêncio e ficam como não lidas. Ao voltar para online, o jogo diz quantas são. Quem manda uma mensagem privada fica sabendo se você está ausente ou em não perturbe. Na lista do F6, aparece quem está ausente ou em não perturbe.",
+          "O histórico privado: as 20 mensagens privadas mais recentes, mandadas e recebidas, voltam ao entrar. Só você vê o seu.",
+          "Quando você manda uma mensagem no chat ou no privado, o jogo toca o som e lê o que você mandou."
+        ],
+        "en": [
+          "Your save on both sides: with an online account, the game keeps the save on the device and sends a copy to the server. Online, it goes right after each save (at most every 20 seconds) and when you leave. Offline, with the profile linked to an account, it goes in the background every 5 minutes if something changed, and when you leave, without you appearing online. The server writes the saves every 10 minutes and when the player leaves. The device's session key never goes to the server.",
+          "\"Which save to keep?\": if the device's save and the server's are different (for example, you played on another device), the game shows both, with the date, pets and coins, and you choose. The one left out is kept as a copy in the perfis/copias folder. Esc decides later.",
+          "The new create account menu: account name, character name, password, repeat password, e-mail (optional, to recover the password), country (with \"Not informed\") and the \"Mark online presence\" checkbox. Checked, the account is also created on the server, with the same save on both sides; unchecked, the account stays only on this device. Then \"Send\" or \"Cancel and go back\".",
+          "Your status: online (the default when you log in), away or do not disturb. Change it in the Server menu or with /online, /away and /dnd. On do not disturb, private messages arrive silently and stay unread; when you go back online, the game tells you how many. Whoever sends you a private message learns if you are away or on do not disturb. The F6 list shows who is away or on do not disturb.",
+          "The private history: your 20 most recent private messages, sent and received, come back when you log in. Only you see yours.",
+          "When you send a message in the chat or in private, the game plays the sound and reads back what you sent."
+        ],
+        "es": [
+          "Tu guardado en los dos lados: con una cuenta en línea, el juego guarda la partida en el dispositivo y envía una copia al servidor. En línea, se envía justo después de cada guardado (como mucho cada 20 segundos) y al salir. Sin conexión, con el perfil vinculado a una cuenta, se envía en segundo plano cada 5 minutos si algo cambió, y al salir, sin que aparezcas en línea. El servidor graba los guardados cada 10 minutos y cuando el jugador sale. La clave de sesión del dispositivo nunca va al servidor.",
+          "\"¿Qué guardado conservar?\": si el guardado del dispositivo y el del servidor son diferentes (por ejemplo, jugaste en otro dispositivo), el juego muestra los dos, con la fecha, las mascotas y las monedas, y tú eliges. El que queda fuera se guarda como copia en la carpeta perfis/copias. Esc decide después.",
+          "El nuevo menú para crear cuenta: nombre de la cuenta, nombre del personaje, contraseña, repetir la contraseña, correo (opcional, para recuperar la contraseña), país (con \"No informado\") y la casilla \"Marcar presencia en línea\". Marcada, la cuenta también se crea en el servidor, con el mismo guardado en los dos lados; desmarcada, la cuenta queda solo en este dispositivo. Después, \"Enviar\" o \"Cancelar y volver\".",
+          "Tu estado: en línea (el predeterminado al entrar), ausente o no molestar. Se cambia en el menú Servidor o con /online, /away y /dnd. En no molestar, los mensajes privados llegan en silencio y quedan como no leídos; al volver a en línea, el juego dice cuántos son. Quien te envía un mensaje privado sabe si estás ausente o en no molestar. La lista del F6 muestra quién está ausente o en no molestar.",
+          "El historial privado: tus 20 mensajes privados más recientes, enviados y recibidos, vuelven al entrar. Solo tú ves el tuyo.",
+          "Cuando envías un mensaje en el chat o en privado, el juego toca el sonido y lee lo que enviaste."
+        ]
+      },
+      "arquivos": {
+        "windows": {
+          "nome": "PetWorlds-0.15.1-windows.zip",
+          "url": "https://github.com/nic-kalenna/pet-worlds-versoes/releases/download/v0.15.1/PetWorlds-0.15.1-windows.zip",
+          "sha256": "1bc873972bb88657c1eca0233d99554e23e35bb739b08f5ee1b5ce52e931278e",
+          "tamanho": 155726622
+        },
+        "linux": {
+          "nome": "PetWorlds-0.15.1-linux.zip",
+          "url": "https://github.com/nic-kalenna/pet-worlds-versoes/releases/download/v0.15.1/PetWorlds-0.15.1-linux.zip",
+          "sha256": "cd4a272e87be752709d2018aaaf0bcaa5b53ea59c479a620f8b98ce3a13a4af3",
+          "tamanho": 143323317
+        },
+        "android": {
+          "nome": "PetWorlds-0.15.1-android.apk",
+          "url": "https://github.com/nic-kalenna/pet-worlds-versoes/releases/download/v0.15.1/PetWorlds-0.15.1-android.apk",
+          "sha256": "2c424d24ac9c073136571c58c6f81a0db4aa6d422c77cdf38bb8b97a19c0fd31",
+          "tamanho": 129230770
+        }
+      }
+    },
+    {
       "versao": "0.15.0",
       "data": "2026-12-01",
       "novidades": {
