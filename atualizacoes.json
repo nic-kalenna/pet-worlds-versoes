@@ -2,6 +2,62 @@
   "formato": 1,
   "versoes": [
     {
+      "versao": "0.15.4",
+      "data": "2026-12-02",
+      "novidades": {
+        "pt-BR": [
+          "O radar (o aviso de parede e o radar da frente e dos lados) dizia \"parede\" no portão do lote, porque o portão fica no muro. Agora ele acha a porta.",
+          "Quando o jogo desiste de reconectar ao servidor, ou o servidor manda você embora, a sua casa volta para a Rua das Gaivotas, como ao desconectar pelo menu. Antes ela ficava presa ao lote, com a porta antiga fechada, mesmo offline.",
+          "Em \"não perturbe\", o bilhete deixado na sua porta e a campainha chegam em silêncio e ficam como não lidos no histórico privado, como as mensagens privadas. Antes tocavam e eram lidos na hora.",
+          "O /reply logo depois de entrar responde a quem mandou a última mensagem guardada enquanto você estava fora. Antes ele não sabia para quem responder.",
+          "Jogando offline, enquanto o save ia para o servidor em segundo plano, o jogo abria o perfil do disco a cada quadro. Agora só confere quando vai mandar.",
+          "Servidor: comandos do jogo com apelido (/tell, /pm, /msg, /block, /unblock, /name...) dados pela linha de comando do Debian davam um erro interno. Agora respondem que só funcionam dentro do jogo.",
+          "Servidor: uma conexão que caía no mesmo instante em que recebia uma mensagem podia interromper o envio de \"quem está perto\" para todos naquele décimo de segundo, e deixar de avisar que uma casa ficou fechada.",
+          "Servidor: com muitas mensagens chegando sem parar, o tick (quem está perto, a gravação dos saves e o /reboot marcado) podia atrasar. Agora ele roda na hora certa."
+        ],
+        "en": [
+          "The radar (the wall warning and the front and side radar) said \"wall\" at a lot's gate, because the gate is in the wall. Now it finds the door.",
+          "When the game gives up reconnecting to the server, or the server sends you away, your house goes back to Rua das Gaivotas, as when you disconnect from the menu. Before, it stayed tied to the lot, with the old door closed, even offline.",
+          "In \"do not disturb\", a note left at your door and the doorbell arrive silently and stay unread in the private history, like private messages. Before, they rang and were read right away.",
+          "/reply right after logging in answers whoever sent the last message kept while you were away. Before, it didn't know who to answer.",
+          "Playing offline, while the save was being sent to the server in the background, the game opened the profile from disk every frame. Now it only checks when it is about to send.",
+          "Server: game commands with an alias (/tell, /pm, /msg, /block, /unblock, /name...) given from the Debian command line caused an internal error. Now they answer that they only work inside the game.",
+          "Server: a connection dropping at the same moment it received a message could interrupt sending \"who is nearby\" to everyone for that tenth of a second, and skip the notice that a house was closed.",
+          "Server: with many messages arriving nonstop, the tick (who is nearby, saving, and a scheduled /reboot) could be delayed. Now it runs on time."
+        ],
+        "es": [
+          "El radar (el aviso de pared y el radar de frente y de los lados) decía \"pared\" en el portón del lote, porque el portón está en el muro. Ahora encuentra la puerta.",
+          "Cuando el juego deja de intentar reconectarse al servidor, o el servidor te saca, tu casa vuelve a la Rua das Gaivotas, como al desconectarte desde el menú. Antes quedaba atada al lote, con la puerta antigua cerrada, incluso sin conexión.",
+          "En \"no molestar\", la nota dejada en tu puerta y el timbre llegan en silencio y quedan como no leídos en el historial privado, como los mensajes privados. Antes sonaban y se leían enseguida.",
+          "/reply justo después de entrar responde a quien mandó el último mensaje guardado mientras no estabas. Antes no sabía a quién responder.",
+          "Jugando sin conexión, mientras la partida se enviaba al servidor en segundo plano, el juego abría el perfil del disco en cada cuadro. Ahora solo lo revisa cuando va a enviarla.",
+          "Servidor: los comandos del juego con alias (/tell, /pm, /msg, /block, /unblock, /name...) dados desde la línea de comandos de Debian daban un error interno. Ahora responden que solo funcionan dentro del juego.",
+          "Servidor: una conexión que se caía justo cuando recibía un mensaje podía interrumpir el envío de \"quién está cerca\" para todos en esa décima de segundo, y no avisar que una casa se cerró.",
+          "Servidor: con muchos mensajes llegando sin parar, el tick (quién está cerca, el guardado de las partidas y el /reboot programado) podía atrasarse. Ahora corre a tiempo."
+        ]
+      },
+      "arquivos": {
+        "windows": {
+          "nome": "PetWorlds-0.15.4-windows.zip",
+          "url": "https://github.com/nic-kalenna/pet-worlds-versoes/releases/download/v0.15.4/PetWorlds-0.15.4-windows.zip",
+          "sha256": "6b89c28c10baab39b959a48325dc776ebbf3c297586b39d555c86985ffc8a221",
+          "tamanho": 155647833
+        },
+        "linux": {
+          "nome": "PetWorlds-0.15.4-linux.zip",
+          "url": "https://github.com/nic-kalenna/pet-worlds-versoes/releases/download/v0.15.4/PetWorlds-0.15.4-linux.zip",
+          "sha256": "7fecba5e7e70111a64a697144e28940b30d4f5ba80d377594b6cd7eb10253a0d",
+          "tamanho": 143244536
+        },
+        "android": {
+          "nome": "PetWorlds-0.15.4-android.apk",
+          "url": "https://github.com/nic-kalenna/pet-worlds-versoes/releases/download/v0.15.4/PetWorlds-0.15.4-android.apk",
+          "sha256": "887b9c6ffb78edce9f6dfde967518d969b66fb1009a7bc774776b2888b3c7f59",
+          "tamanho": 129147114
+        }
+      }
+    },
+    {
       "versao": "0.15.3",
       "data": "2026-12-02",
       "novidades": {
