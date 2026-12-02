@@ -2,6 +2,50 @@
   "formato": 1,
   "versoes": [
     {
+      "versao": "0.15.2",
+      "data": "2026-12-02",
+      "novidades": {
+        "pt-BR": [
+          "Online, o portão do seu lote na Vila das Casas não levava para dentro da sua casa: o portão fica no muro do lote, e o jogo tratava como parede. Agora você entra andando contra o portão ou apertando Enter nele.",
+          "Online, a porta antiga da Rua das Gaivotas ainda levava para a sua casa. Agora ela fica fechada online; a sua casa é a do seu lote. Offline, a casa da Rua das Gaivotas continua sendo a sua.",
+          "Se algo desfizer a ligação da sua casa com o portão do lote, o jogo liga de novo sozinho.",
+          "Enter numa porta entra por ela, como andar contra a porta."
+        ],
+        "en": [
+          "Online, the gate of your lot in the House Village did not lead into your house: the gate is on the lot wall, and the game treated it as a wall. Now you go in by walking against the gate or pressing Enter on it.",
+          "Online, the old door on Gaivotas Street still led to your house. Now it stays closed online; your house is the one on your lot. Offline, the Gaivotas Street house is still yours.",
+          "If something undoes the link between your house and the lot gate, the game links it again by itself.",
+          "Enter on a door goes through it, like walking against the door."
+        ],
+        "es": [
+          "En línea, el portón de tu lote en la Villa de las Casas no llevaba al interior de tu casa: el portón está en el muro del lote, y el juego lo trataba como pared. Ahora entras caminando contra el portón o pulsando Enter en él.",
+          "En línea, la puerta antigua de la calle Gaivotas todavía llevaba a tu casa. Ahora queda cerrada en línea; tu casa es la de tu lote. Sin conexión, la casa de la calle Gaivotas sigue siendo la tuya.",
+          "Si algo deshace el vínculo de tu casa con el portón del lote, el juego lo vincula de nuevo solo.",
+          "Enter en una puerta entra por ella, como caminar contra la puerta."
+        ]
+      },
+      "arquivos": {
+        "windows": {
+          "nome": "PetWorlds-0.15.2-windows.zip",
+          "url": "https://github.com/nic-kalenna/pet-worlds-versoes/releases/download/v0.15.2/PetWorlds-0.15.2-windows.zip",
+          "sha256": "9170836978546f82e75d8bbbce81a60458b8ee8b7cee7df4a05b84c2de736233",
+          "tamanho": 155732959
+        },
+        "linux": {
+          "nome": "PetWorlds-0.15.2-linux.zip",
+          "url": "https://github.com/nic-kalenna/pet-worlds-versoes/releases/download/v0.15.2/PetWorlds-0.15.2-linux.zip",
+          "sha256": "05865d27b53c7c3108a0703e97f53122b1550082b9a67a19cf87f3bc417ea579",
+          "tamanho": 143329665
+        },
+        "android": {
+          "nome": "PetWorlds-0.15.2-android.apk",
+          "url": "https://github.com/nic-kalenna/pet-worlds-versoes/releases/download/v0.15.2/PetWorlds-0.15.2-android.apk",
+          "sha256": "4ac435b656923ac9fc930972d540283dc3cbb249632cdf2b00e6fed52e6a857a",
+          "tamanho": 129234969
+        }
+      }
+    },
+    {
       "versao": "0.15.1",
       "data": "2026-12-01",
       "novidades": {
