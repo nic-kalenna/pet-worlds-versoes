@@ -2,6 +2,50 @@
   "formato": 1,
   "versoes": [
     {
+      "versao": "0.15.3",
+      "data": "2026-12-02",
+      "novidades": {
+        "pt-BR": [
+          "A Vila das Casas agora tem 40 lotes, perto da praça e da casa da Rua das Gaivotas. Os lotes 1 a 4 continuam no mesmo lugar, e as casas que já existem não mudam. Os portões aparecem no radar e pelo teclado, cada um no seu lote.",
+          "Para a equipe: quando 80% dos lotes tiverem dono, o servidor avisa (no registro e para quem é da equipe e está conectado) que é hora de abrir um bairro novo na borda da cidade.",
+          "Uns 300 prédios fechados perto da praça deram lugar aos lotes novos. Os outros prédios continuam com o mesmo id e no mesmo lugar.",
+          "A cidade sai igual no jogo e no servidor mesmo sem os arquivos de idioma (o mercado e a padaria eram achados pelo nome traduzido)."
+        ],
+        "en": [
+          "The House Village now has 40 lots, near the square and the Gaivotas Street house. Lots 1 to 4 stay in the same place, and existing houses don't change. The gates show on the radar and through the keyboard, each on its lot.",
+          "For the staff: when 80% of the lots have owners, the server warns (in the log and to staff members online) that it's time to open a new neighborhood at the edge of the city.",
+          "About 300 closed buildings near the square made room for the new lots. The other buildings keep the same id and place.",
+          "The city comes out the same in the game and on the server even without the language files (the market and the bakery were found by their translated name)."
+        ],
+        "es": [
+          "La Villa de las Casas ahora tiene 40 lotes, cerca de la plaza y de la casa de la calle Gaivotas. Los lotes 1 a 4 siguen en el mismo lugar, y las casas que ya existen no cambian. Los portones aparecen en el radar y con el teclado, cada uno en su lote.",
+          "Para el equipo: cuando el 80% de los lotes tenga dueño, el servidor avisa (en el registro y a quien es del equipo y está conectado) que es hora de abrir un barrio nuevo en el borde de la ciudad.",
+          "Unos 300 edificios cerrados cerca de la plaza dieron lugar a los lotes nuevos. Los demás edificios mantienen el mismo id y el mismo lugar.",
+          "La ciudad sale igual en el juego y en el servidor incluso sin los archivos de idioma (el mercado y la panadería se encontraban por el nombre traducido)."
+        ]
+      },
+      "arquivos": {
+        "windows": {
+          "nome": "PetWorlds-0.15.3-windows.zip",
+          "url": "https://github.com/nic-kalenna/pet-worlds-versoes/releases/download/v0.15.3/PetWorlds-0.15.3-windows.zip",
+          "sha256": "4f6e2eb7152000a4b64f9b987dd2f6c2df0f221fd2ee27adbd56c4f74be8f185",
+          "tamanho": 155736205
+        },
+        "linux": {
+          "nome": "PetWorlds-0.15.3-linux.zip",
+          "url": "https://github.com/nic-kalenna/pet-worlds-versoes/releases/download/v0.15.3/PetWorlds-0.15.3-linux.zip",
+          "sha256": "bd596171a3771e8358ac77c12dc27c4a9e18b56730dd903e6262aa83b4ce6e57",
+          "tamanho": 143332910
+        },
+        "android": {
+          "nome": "PetWorlds-0.15.3-android.apk",
+          "url": "https://github.com/nic-kalenna/pet-worlds-versoes/releases/download/v0.15.3/PetWorlds-0.15.3-android.apk",
+          "sha256": "3ad7f4c63df68180821491664bff88384c59a14058737b656ab10afd4738f318",
+          "tamanho": 129239168
+        }
+      }
+    },
+    {
       "versao": "0.15.2",
       "data": "2026-12-02",
       "novidades": {
